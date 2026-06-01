@@ -7,8 +7,8 @@
     "test": "vitest"
   },
   "devDependencies": {
-    "vitest": "^1.2.0",
-    "playwright": "^1.41.0",
+    "vitest": "^4.1.0",
+    "playwright": "^1.55.1",
     "playwright-cssom-snapshot": "workspace:*"
   }
 }
